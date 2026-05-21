@@ -279,3 +279,5 @@ This project is developed as an academic capstone (CS323). All rights reserved.
 ---
 
 *Built with ⬡ BlockGuard Framework · Dual-AI IP Protection Suite*
+#   b l o c k g u a r d  
+ 
