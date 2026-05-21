@@ -1,0 +1,45 @@
+# =============================================================================
+# BlockGuard AI Suite — .gitignore
+# =============================================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Environment & Secrets (CRITICAL: never commit these) ---
+.env
+*.env.local
+
+# --- Database ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Uploads (user content) ---
+uploads/
+
+# --- OS & Editor Artifacts ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Logs ---
+*.log
+logs/

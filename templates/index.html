@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlockGuard — IP Protection Framework</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="/static/js/app.js" defer></script>
+</head>
+<body>
+
+    <!-- ============================================================
+         STICKY NAVBAR
+    ============================================================ -->
+    <nav class="navbar" id="navbar">
+        <a class="nav-logo" href="#hero">BLOCKGUARD</a>
+        <div class="nav-links">
+            <a href="#hero"     class="nav-link">Home</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#hub"      class="nav-cta">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- ============================================================
+         HERO SECTION
+    ============================================================ -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+                <h1 class="hero-title">
+                    A Resilient Framework <span class="hero-gradient">for Intellectual Property Protection Against Digital Piracy</span>
+                </h1>
+            <p class="hero-sub">
+                Secure digital assets via Perceptual Hashing and NLP Sequence<br class="break-md">
+                Matching on an immutable ledger.
+            </p>
+            <div class="hero-btns">
+                <a href="#hub"      class="btn-hero-primary">Get Started</a>
+                <a href="#services" class="btn-hero-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICES SECTION
+    ============================================================ -->
+    <section class="services" id="services">
+        <div class="section-inner">
+            <h2 class="section-title">Our Best Services</h2>
+            <p class="section-sub">
+                The BlockGuard Framework utilizes a Dual-AI architecture to protect Intellectual Property.
+            </p>
+            <div class="services-grid">
+                <div class="svc-card">
+                    <h3 class="svc-title">Secure Storage</h3>
+                    <p class="svc-desc">
+                        Traceability models register creators as originating nodes to ensure authentic ownership.
+                    </p>
+                </div>
+                <div class="svc-card">
+                    <h3 class="svc-title">AI Analysis</h3>
+                    <p class="svc-desc">
+                        Advanced Dual-AI engines detect both visual and textual piracy in high-speed real-time.
+                    </p>
+                </div>
+                <div class="svc-card">
+                    <h3 class="svc-title">Code is Law</h3>
+                    <p class="svc-desc">
+                        Proactive enforcement through DRM-by-design, reducing reliance on slow legal processes.
+                    </p>
+                </div>
+                <div class="svc-card">
+                    <h3 class="svc-title">RAG Knowledge Base</h3>
+                    <p class="svc-desc">
+                        Employs Retrieval-Augmented Generation grounded in localized research. Delivers
+                        instant, hallucination-free insights into piracy frameworks and legal statutes.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         IP DEFENSE HUB — functional app
+    ============================================================ -->
+    <section class="hub" id="hub">
+        <div class="section-inner">
+            <h2 class="hub-title">IP Defense Hub</h2>
+
+            <div class="hub-grid">
+
+                <!-- CREATOR REGISTRY -->
+                <div class="hub-card" id="card-registry">
+                    <h3 class="hub-card-title">Creator Registry</h3>
+                    <p class="hub-card-sub">Register your asset to the immutable blockchain ledger.</p>
+
+                    <div class="form-group">
+                        <label class="form-label" for="owner-input">Creator Name</label>
+                        <input
+                            type="text"
+                            id="owner-input"
+                            class="form-control"
+                            placeholder="e.g. Juan dela Cruz"
+                            maxlength="128"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="file-input">Upload Asset</label>
+                        <label class="file-zone" for="file-input" id="drop-zone">   
+                            <span class="file-zone-text" id="file-drop-text">Drop file here or click to browse</span>
+                            <span class="file-zone-hint">Images · PDF · DOCX · TXT · CSV · Code files</span>
+                            <input
+                                type="file"
+                                id="file-input"
+                                class="file-input-hidden"
+                                accept=".jpg,.jpeg,.png,.gif,.bmp,.webp,.pdf,.docx,.txt,.csv,.md,.py,.html,.json,.xml,.js,.css,.zip,.mp3,.mp4"
+                            >
+                        </label>
+                    </div>
+
+                    <button class="btn-mint" id="register-btn" type="button">
+                        Mint to Blockchain
+                    </button>
+                </div>
+
+                <!-- AI MONITORING AGENT -->
+                <div class="hub-card" id="card-scanner">
+                    <h3 class="hub-card-title">AI Monitoring Agent</h3>
+                    <p class="hub-card-sub">Detect infringement via URL crawler or file upload.</p>
+
+                    <div class="form-group">
+                        <label class="form-label" for="scan-url-input">Suspected Piracy URL</label>
+                        <input
+                            type="url"
+                            id="scan-url-input"
+                            class="form-control"
+                            placeholder="https://piracy-site.com/stolen-file.jpg"
+                        >
+                    </div>
+
+                    <div class="divider-or">— OR —</div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="suspect-input">Upload Suspected File</label>
+                        <label class="file-zone file-zone--sm" for="suspect-input" id="suspect-zone">
+                            <span class="file-zone-text" id="suspect-drop-text">Select file to analyse</span>
+                            <input
+                                type="file"
+                                id="suspect-input"
+                                class="file-input-hidden"
+                            >
+                        </label>
+                    </div>
+
+                    <button class="btn-scan" id="scan-btn" type="button">
+                        ▶ Execute AI Analysis
+                    </button>
+
+                    <div class="console-log" id="console-log" role="log" aria-live="polite">System idle. Awaiting commands...</div>
+                </div>
+
+                <!-- PROVENANCE ANALYTICS -->
+                <div class="hub-card hub-card--chart" id="card-analytics">
+                    <h3 class="hub-card-title">Provenance Analytics</h3>
+                    <div class="chart-legend">
+                        <span class="legend-dot legend-dot--prot"></span>
+                        <span class="legend-lbl"><span id="protected-count">0</span> Protected</span>
+                        <span class="legend-dot legend-dot--infr"></span>
+                        <span class="legend-lbl"><span id="infringed-count">0</span> Infringed</span>
+                    </div>
+                    
+                    <!-- Added relative positioning and flex to center the overlay -->
+                    <div class="chart-wrap" style="position: relative; display: flex; align-items: center; justify-content: center;">
+                        <canvas id="analytics-chart" aria-label="Provenance analytics doughnut chart"></canvas>
+                        
+                        <!-- Center Text Overlay -->
+                        <div id="chart-center-text" style="position: absolute; text-align: center; pointer-events: none;">
+                            <div id="chart-total" style="font-size: 2.5rem; font-weight: 800; color: white; line-height: 1;">0%</div>
+                            <div id="chart-label" style="font-size: 0.75rem; color: #8fa1c9; text-transform: uppercase; letter-spacing: 1px;">Protection Rate</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IMMUTABLE LEDGER -->
+                <div class="hub-card hub-card--ledger" id="card-ledger">
+                    <h3 class="hub-card-title">Immutable Ledger</h3>
+                    <div class="table-scroll">
+                        <table class="ledger-table">
+                            <thead>
+                                <tr>
+                                    <th>Asset</th>
+                                    <th>Fingerprint</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="ledger-tbody">
+                                <tr class="table-empty">
+                                    <td colspan="3">Loading ledger…</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div><!-- /.hub-grid -->
+        </div>
+    </section>
+
+    <!-- ============================================================
+         CHATBOT FAB + PANEL
+    ============================================================ -->
+    <button class="chat-fab" id="chat-fab" aria-label="Open AI Research Assistant" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <circle cx="12" cy="12" r="5"></circle>
+            <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"></circle>
+        </svg>
+    </button>
+
+    <aside class="chat-panel" id="chat-panel" aria-hidden="true" aria-label="AI Research Assistant">
+        <div class="chat-panel-header">
+            <span class="chat-panel-title">BlockGuard RAG Assistant</span>
+            <button class="chat-close" id="chat-close-btn" aria-label="Close chatbot">✕</button>
+        </div>
+        <div class="chat-messages" id="chat-messages" role="log" aria-live="polite">
+            <div class="bubble bubble--bot">
+                <p>Hello! I'm the BlockGuard AI powered by LLaMA 3.1.</p>
+                <p style="margin-top:6px;">Ask me about digital piracy, the AVIA report, blockchain IP protection, or how BlockGuard works.</p>
+                <p style="margin-top:6px;"><em>Pwede rin kang magtanong sa Filipino, Cebuano, o Taglish!</em> 🇵🇭</p>
+            </div>
+        </div>
+        <div class="chat-input-row">
+            <input
+                type="text"
+                class="chat-input"
+                id="chat-input"
+                placeholder="Ask about piracy, AVIA, IP law…"
+                maxlength="2000"
+                aria-label="Chat message"
+            >
+            <button class="chat-send" id="chat-send-btn" aria-label="Send message">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="alert" aria-live="assertive"></div>
+
+</body>
+</html>
